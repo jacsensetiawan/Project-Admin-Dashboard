@@ -15,16 +15,41 @@
 
 .sidebar {
     grid-area: sidebar;
-    background-color: aqua;
+    background-color: rgb(41, 134, 227);
+    display: flex;
+    flex-direction: column;
 }
 
 .header {
     grid-area: header;
-    background-color: blue;
+    background-color: rgb(255, 255, 255);
     min-height: 100px;
 }
 
 .main {
     grid-area: main;
-    background-color: palevioletred;
+    background-color: rgb(212, 212, 212);
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.primary-nav,
+.secondary-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
 }
