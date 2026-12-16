@@ -144,3 +144,31 @@ nav a {
     grid-template-rows: auto 1fr;
     gap: 100px;
 }
+
+.project-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 6px solid rgb(234, 182, 25);
+    box-shadow: 1px 1px 4px rgb(185, 172, 172);
+}
+
+.card-actions {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.card-actions img {
+    width: 15px;
+    height: 15px;
+}
