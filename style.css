@@ -40,6 +40,25 @@ nav {
     display: flex;
     flex-direction: column;
     gap: 50px;
+    padding: 15px;
+}
+
+.branding {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 15px;
+    gap: 10px;
+    color: white;
+}
+
+.branding img {
+    width: 40px;
+    height: 40px;
+}
+
+.branding h1 {
+    font-size: 20px;
 }
 
 .primary-nav,
@@ -52,6 +71,18 @@ nav {
 nav ul {
     list-style: none;
     padding: 0;
+}
+
+nav li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+nav img {
+    width: 25px;
+    height: 25px;
 }
 
 nav a {
