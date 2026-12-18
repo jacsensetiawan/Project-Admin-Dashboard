@@ -1,5 +1,6 @@
 * {
     margin: 0;
+    font-family: 'Roboto', sans-serif;
 }
 
 /* Layout Section */
@@ -88,6 +89,7 @@ nav img {
 nav a {
     text-decoration: none;
     color: white;
+    font-weight: 600;
 }
 
 /* Header Section */
@@ -100,7 +102,7 @@ nav a {
 }
 
 .top-row {
-    gap: 150px;
+    gap: 100px;
 }
 
 
@@ -116,6 +118,9 @@ nav a {
     flex-grow : 1;
 }
 
+.profile {
+    padding: 0 50px;
+}
 
 .search-icon,
 .notification-icon {
@@ -142,17 +147,27 @@ nav a {
 .greeting-text {
     display: flex;
     flex-direction: column;
+    font-weight: 700;
+}
+
+.greeting-avatar {
+    width: 50px;
+    height: 50px;
+}
+
+.first-line {
+    font-size: 10px;
+}
+
+.second-line {
+    font-size: 20px;
 }
 
 .actions {
     display: flex;
     flex-direction: row;
     gap: 15px;
-}
-
-.greeting-avatar {
-    width: 50px;
-    height: 50px;
+    padding: 0 50px;
 }
 
 .actions button {
@@ -166,8 +181,8 @@ nav a {
 /* Main Section */
 .main {
     display: grid;
-    grid-template-columns: 600px 1fr;
-    gap: 100px;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
     padding: 20px;
 }
 
@@ -177,10 +192,17 @@ nav a {
     gap: 30px;
 }
 
+.projects h2,
+.announcements h2,
+.trendings h2 {
+    padding: 0 0 15px;
+}
+
 .project-cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
+    grid-auto-rows: 1fr;
 }
 
 .card {
@@ -198,11 +220,30 @@ nav a {
     flex-direction: row;
     justify-content: flex-end;
     gap: 10px;
+    margin-top: auto;
+    padding: 10px;
 }
-
+.card-actions button {
+    background-color: white;
+    border-style: none;
+}
 .card-actions img {
     width: 15px;
     height: 15px;
+}
+
+.card h3,
+.announce h3,
+.trend h3 {
+    font-size: 18px;
+}
+
+.card p,
+.announce p,
+.trend p {
+    font-size: 12px;
+    color: #737373;
+    max-width: 270px;
 }
 
 .announce-cards,
@@ -214,6 +255,7 @@ nav a {
     border-radius: 5px;
     box-shadow: 1px 1px 4px rgb(185, 172, 172);
     gap: 15px;
+    max-width: 250px;
 }
 
 .announce:not(:last-child),
